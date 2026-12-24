@@ -1,0 +1,13 @@
+# build output
+bin/
+bin-dev/
+obj/
+*.old
+# test output: exports of real config DBs + customer displays — never commit
+tests/out/
+__pycache__/
+*.pyc
+# local
+.vs/
+*.user
+spike/*.png
