@@ -1,5 +1,7 @@
 # g64-mcp — MCP server for ICONICS GENESIS64 (GraphWorX + Workbench)
 
+> Independent tool, not affiliated with or endorsed by ICONICS / Mitsubishi Electric. GENESIS64, GraphWorX and Workbench are their trademarks. No ICONICS binaries are included: g64 loads the DLLs of a licensed GENESIS64 installation on the same PC at runtime.
+
 C# / .NET 10, official MCP C# SDK (ModelContextProtocol 2.5). ICONICS assemblies are loaded at runtime
 from the GENESIS64 install folder (never copied). Unofficial; not affiliated with ICONICS.
 
